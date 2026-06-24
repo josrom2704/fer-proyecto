@@ -216,26 +216,112 @@ textarea:focus, input:focus {
 }
 
 .nav-item svg {
-  width: 24px;
-  height: 24px;
+  width: 20px;
+  height: 20px;
 }
 
 /* Layout Utilities */
 .app-container {
-  padding: 24px;
+  padding: 20px;
   padding-bottom: 90px; /* Space for bottom nav */
   height: 100vh;
   overflow-y: auto;
 }
 
 .header {
-  margin-bottom: 30px;
-  padding-top: 20px;
+  margin-bottom: 24px;
+  padding-top: 16px;
 }
 
 .header-title {
-  font-size: 28px;
+  font-size: 26px;
   background: linear-gradient(to right, #fff, var(--text-secondary));
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
+}
+
+/* Custom Scrollbar */
+.app-container::-webkit-scrollbar {
+  width: 4px;
+}
+.app-container::-webkit-scrollbar-track {
+  background: transparent;
+}
+.app-container::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 2px;
+}
+
+/* Select dropdown */
+select {
+  width: 100%;
+  background: rgba(0, 0, 0, 0.2);
+  border: 1px solid var(--glass-border);
+  border-radius: 12px;
+  padding: 12px 16px;
+  color: var(--text-primary);
+  font-family: 'Outfit', sans-serif;
+  font-size: 15px;
+  margin-bottom: 12px;
+  cursor: pointer;
+  appearance: none;
+}
+
+select:focus {
+  outline: none;
+  border-color: var(--highlight-color);
+}
+
+select option {
+  background: var(--secondary-color);
+  color: var(--text-primary);
+}
+
+/* Range slider */
+input[type="range"] {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 6px;
+  border-radius: 3px;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  margin: 0;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: var(--highlight-color);
+  cursor: pointer;
+  box-shadow: 0 0 6px rgba(91, 192, 190, 0.5);
+}
+
+/* Audio / Video */
+audio, video {
+  width: 100%;
+  border-radius: 12px;
+  margin-top: 8px;
+}
+
+/* Unordered lists */
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+ul li {
+  padding-left: 16px;
+  position: relative;
+  margin-bottom: 8px;
+}
+
+ul li::before {
+  content: '•';
+  color: var(--highlight-color);
+  position: absolute;
+  left: 0;
 }
